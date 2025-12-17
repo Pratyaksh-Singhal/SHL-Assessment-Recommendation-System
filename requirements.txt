@@ -2,6 +2,16 @@ setuptools
 numpy
 pandas
 ipykernel
+langchain-core
+langchain-community
+langchain[google-genai]
+dotenv
+scikit-learn
+beautifulsoup4
+streamlit
+openpyxl
+fastapi
+lxml
 
 
 -e .
